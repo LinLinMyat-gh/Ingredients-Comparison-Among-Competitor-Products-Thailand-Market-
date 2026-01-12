@@ -20,9 +20,11 @@ After completing the ingredient data verification process, competitor products w
 ### Result
 
 ![photo_6282783422107291090_y](https://github.com/user-attachments/assets/017d7ecb-cfca-4d5c-bcdd-3b63b88532e1)
-![photo_6282783422107291092_y](https://github.com/user-attachments/assets/df94ff29-973d-4d5c-8d6c-642a4a164b3a)
-![photo_6282783422107291094_y](https://github.com/user-attachments/assets/07a120f5-d72e-4be1-9e1a-12fe9a416ad2)
 ![photo_6282783422107291095_y](https://github.com/user-attachments/assets/86bb96a4-5217-4fdf-ad86-eb1fc0770d6f)
+![photo_6282783422107291092_y](https://github.com/user-attachments/assets/df94ff29-973d-4d5c-8d6c-642a4a164b3a)
+![photo_6282783422107291091_y](https://github.com/user-attachments/assets/71d8f9b5-60c5-4854-9ac9-ad323731fef4)
+![photo_6282783422107291094_y](https://github.com/user-attachments/assets/07a120f5-d72e-4be1-9e1a-12fe9a416ad2)
+![photo_6282783422107291093_y](https://github.com/user-attachments/assets/a886a84c-30e1-4323-bfa3-653fc15b72eb)
 ![photo_6282783422107291096_y](https://github.com/user-attachments/assets/799f37c0-1cd6-49e4-a945-ad1e00078e41)
 ![photo_6282783422107291097_y](https://github.com/user-attachments/assets/03b30e66-8f9e-4a1e-b483-64bb513cc875)
 ![photo_6282783422107291098_y](https://github.com/user-attachments/assets/dbd0a520-deba-4937-9d69-53c950cbed10)
